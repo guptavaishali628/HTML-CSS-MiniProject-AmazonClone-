@@ -1,0 +1,43 @@
+/* bydefault set padding margin in univeral as 0 jissme hum jab button bgera create krte hai to usse bachne k liye */
+*{
+    padding:0;
+    margin: 0;
+   color: white;
+}
+
+
+#navbar{
+    height: 60px;
+    background-color: #0f1111;
+}
+
+button{
+    background-color: #f08804;
+}
+
+#logo{
+    color: #f08804;
+    font-size: 25px;
+}
+
+a{
+    margin-right:150px /*used to give space between border to border*/
+}
+
+#content{
+    height: 560px;
+}
+
+.contentBox{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+    color: black;
+}
+
+footer{
+    background-color: #0f1111;
+    text-align: center;
+ }
+
